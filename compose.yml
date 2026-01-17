@@ -1,0 +1,18 @@
+services:
+  lab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8888:8888"
+
+    # Mount only mutable dirs
+    volumes:
+      - .:/workspace
+      - ./data:/workspace/data
+      - ./outputs:/workspace/outputs
+      - ./notebooks:/workspace/notebooks
+
+    working_dir: /workspace
+    environment:
+      - PYTHONPATH=/workspace
