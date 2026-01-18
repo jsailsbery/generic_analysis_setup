@@ -1,4 +1,4 @@
-# jupyter_ex (local research notebooks)
+# analysis env jupyter (local research notebooks)
 
 This repo is set up to run **entirely in containers** (no Python packages installed on your laptop).
 
@@ -26,19 +26,6 @@ Stop:
 ```bash
 docker compose -f compose.yml down
 ```
-
-### Legacy build (kept for compatibility)
-The original files remain:
-- `Dockerfile`
-- `requirements.txt`
-
-If you need the old environment exactly:
-
-```bash
-docker build -t jupyter_ex:legacy .
-docker run --rm -it -p 8888:8888 -v "$(pwd)":/app jupyter_ex:legacy
-```
-
 ## Data & outputs
 
 Local-only directories (gitignored):
