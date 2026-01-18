@@ -16,3 +16,5 @@ services:
     working_dir: /workspace
     environment:
       - PYTHONPATH=/workspace
+      DATA_DIR: /data
+
